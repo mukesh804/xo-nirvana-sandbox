@@ -1,0 +1,22 @@
+{
+  "name": "xo-nirvana-sandbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fixture repo for the Nirvana agent-sandbox persistence test: real clone, real dependency install, real resume.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "verify": "node src/verify.js"
+  },
+  "dependencies": {
+    "express": "4.19.2",
+    "lodash": "4.17.21",
+    "axios": "1.7.2",
+    "chalk": "4.1.2",
+    "dayjs": "1.11.11",
+    "uuid": "9.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
