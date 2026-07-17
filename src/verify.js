@@ -16,7 +16,9 @@ function check(name, fn) {
 check('express', () => typeof require('express')().listen);
 check('lodash', () => require('lodash').chunk([1, 2, 3, 4], 2).length);
 check('axios', () => typeof require('axios').get);
-check('chalk', () => require('chalk').red('x').length > 1);
+// Not chalk.red('x').length — chalk strips colour when stdout is not a TTY,
+// which makes the assertion depend on how the process was launched.
+check('chalk', () => typeof require('chalk').red);
 check('dayjs', () => require('dayjs')('2026-01-01').year());
 check('uuid', () => require('uuid').v4().length);
 
